@@ -2,28 +2,70 @@
 _Clase Teórica 1_
 ## 2.1 Introducción: Caos, Procesos y Agilidad
 > ### Antecedentes Históricos
-> > La Industria del Software es bastante reciente históricamente y muy diferente a otras porque...
 > > #### Breve linea temporal
-> > > * **Osborne 1979:** Describió una “nueva revolución industrial”
-> > > * **Tofler 1980:** Llamó al surgimiento de la microelectrónica parte de la “tercera ola de cambio” en la historia de la humanidad. 
-> > > * **Naisbitt 1982:** Predijo la transformación de una sociedad industrial en una “sociedad de la información”.
-> > > * **Feigenbaum y McCorduck 1983:** Sugirieron que la información y el conocimiento (controlados por computadoras) serían el punto de enfoque para el poder en el siglo XXI. 
-> > > * **En la actualidad:** Una enorme industria del software se ha convertido en un factor dominante en la economía del mundo industrializado. El programador solitario a sido cambiado por equipos especialistas en software, donde cada uno se enfoca en una parte de la tecnología requerida para desarrollar una aplicación compleja
+> > * **Osborne 1979:** Describió una “nueva revolución industrial”
+> > * **Tofler 1980:** Llamó al surgimiento de la microelectrónica parte de la “tercera ola de cambio” en la historia de la humanidad. 
+> > * **Naisbitt 1982:** Predijo la transformación de una sociedad industrial en una “sociedad de la información”.
+> > * **Feigenbaum y McCorduck 1983:** Sugirieron que la información y el conocimiento (controlados por computadoras) serían el punto de enfoque para el poder en el siglo XXI. 
+> >  Durante los años posteriores siguió con la misma tendencia de crecimiento, teniendo cada vez mas relevancia en el mundo.
+> >  * **En la actualidad:** Una enorme industria del software se ha convertido en un factor dominante en la economía del mundo industrializado. El programador solitario a sido cambiado por equipos especialistas en software, donde cada uno se enfoca en una parte de la tecnología requerida para desarrollar una aplicación compleja
 
 > > > ![Linea temporal de la ingeniería del software](https://github.com/jas1008/GESPRO_Teoria_2021/blob/main/ClaseTeoria1/historia-del-software-etapas.jpg?raw=true)
 
-> ### Definición y Creación de Estándares y Disciplinas como...
-> > Ingeniería del Software
-> > > 
-> > Gestión de Proyectos Predictiva
-> > > 
-> > Estándares de producción y mantenimiento Software
+-----------------------------------
+
+> ### Definición y Creación de Estándares y Disciplinas
+
+> Surge la necesidad de definir unos estándares para la producción y mantenimiento de software
+
+> > **Ingeniería del Software**
+
+> > La Ingeniería de Software es una de las ramas de las ciencias de la computación que estudia la creación de software confiable y de calidad, basándose en métodos y técnicas de ingeniería.
+
+> > **Gestión de Proyectos Predictiva**
+
+> > La gestión de proyectos predictiva es la disciplina que trata de la planificación, organización, seguimiento y control de los aspectos de un proyecto para alcanzar los objetivos del mismo de forma segura y satisfaciendo las especificaciones definidas de plazo y coste. Se basa en la planificación, el seguimiento y el control.
+> > * Especificar los objetivos del proyecto (definidos en el alcance)
+> > * Estructurarlo en actividades y tareas
+> > * Establecer la secuencia, prioridades y dependencia entre tareas.
+> > * Estimar la duración de las tareas.
+> > * Definir los recursos disponibles.
+> > * Definir el presupuesto
+
+> > **Estándares de producción y mantenimiento Software**
+
+> > Engloba los procesos más relacionados con la gestión y preparación, necesarios para el desarrollo del sistema software.
+
+> > Preparación y provisión.
+> > Definir el alcance del desarrollo a realizar, las infraestructuras técnicas necesarias para su ejecución y los acuerdos de gestión del proceso.
+
+> > Administración del proyecto.
+> > Comprende las actividades y tareas necesarias para la correcta administración del proyecto.
+
+> > Procesos operativos
+> > Define los procesos a realizar desde el punto de vista de la construcción del sistema software.
+
+> > Análisis
+> > Comprende las actividades y tareas en la fase de análisis del sistema de información (ASI), y las definidas  en la fase de planificación de pruebas (PPB1), y parcialmente, en la fase de análisis y diseño de las pruebas (APB), indicando además las herramientas de uso en cada actividad y tarea.
+
+> > Diseño
+> > Comprende las actividades y tareas en la fase de diseño del sistema de información (DSI), y parcialmente, las definidas en la fase de análisis y diseño de las pruebas (APB)., indicando además las herramientas de uso en cada actividad y tarea.
+
+> > Implementación
+> > Comprende las actividades y tareas en la fase de construcción del sistema de información (CSI), y parcialmente,  en la fase de ejecución de pruebas (EPB), indicando además las herramientas de uso en cada actividad y tarea.
+> > Se indican también las mejores prácticas de aplicación en dicha fase, orientadas a mejorar tanto la ejecución del propio proceso, como a optimizar la tarea de entrega del sistema software.
+
+> > Implantación y aceptación del sistema
+> > Comprende las actividades y tareas en la fase de implantación y aceptación del sistema (IAS), y parcialmente,  en la fase de ejecución de pruebas (EPB).
+
+> > Aseguramiento de la calidad
+> > Asegurará que los productos obtenidos y los procesos del ciclo de vida del proyecto cumplen con los requerimientos y los planes establecidos.
+
+
+
 > > > 
 > ### Creación del Concepto de Agilidad
-> > Posibilidades
-> > > p
-> > Cosas Buenas de la agilidad
-> > > p
+> > La agilidad es la capacidad de diseñar los pasos a seguir en función del aprendizaje que surge de los resultados producidos por los pasos anteriores y de la habilidad de adaptarse a los cambios del contexto, con el fin de alcanzar los objetivos propuestos de manera efectiva
 
 ## 2.2 El Manifiesto Ágil
 > ### Posee cuatro pilares fundamentales:
