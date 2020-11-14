@@ -4,15 +4,12 @@ _Clase Teórica 1_
 > ### Antecedentes Históricos
 > > La Industria del Software es bastante reciente históricamente y muy diferente a otras porque...
 
-> > #### Antecedentes Históricos
-> > La Industria del Software es bastante reciente históricamente y muy diferente a otras porque...
-
-
-
-> > **Osborne 1979 **
+> > #### Osborne 1979
 > > Describió una “nueva revolución industrial”
-**Tofler 1980**
-Llamó al surgimiento  de la  microelectrónica parte de la “tercera ola de cambio” en la historia de la humanidad.
+
+> > #### Tofler 1980
+> > Llamó al surgimiento  de la  microelectrónica parte de la “tercera ola de cambio” en la historia de la humanidad.
+
 **Naisbitt 1982 **
 Predijo la transformación de una sociedad industrial  en una “sociedad de la información”.
 **Feigenbaum y McCorduck 1983. **
