@@ -29,7 +29,7 @@ _Clase Teórica 1_
 > ### Posee cuatro pilares fundamentales:
 > > Personas ANTES que Procesos
 
-> > Los procesos son una parte muy importante de la gestión de Proyectos dado que estos son una guía de operación formada por una serie de herramientas que, si están implementadas correctamente mejoran la eficiencia y dan un gran apoyo.
+> > Los procesos son una parte muy importante de la gestión de Proyectos dado que estos son una guía de operación formada por una serie de herramientas que, si están implementadas correctamente mejoran la eficiencia y dan un gran apoyo.                                                                                      
     Sin embargo, por muy novedosos o eficientes que sean estos, si no tienen tras ellos un equipo de personas con la formación y la actitud adeudadas, generarán pocos o ningún resultado.
     En realidad, y así lo demuestran los estudios más recientes en producción basada en procesos y reingeniería de procesos, los procesos deben ser una ayuda y soporte para guiar el trabajo; adaptándose estos a las organizaciones, equipos y personas que hacen uso de ellos y no al revés.
     El enfoque de que buenos procesos significa buenos resultados fue creado durante los 90, y a día de hoy, en proyectos siempre cambiantes donde se requiere adaptabilidad e innovación, no darse cuenta de este hecho es comprar un billete al fracaso.
