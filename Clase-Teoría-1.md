@@ -4,6 +4,11 @@ _Clase Teórica 1_
 > ### Antecedentes Históricos
 > > La Industria del Software es bastante reciente históricamente y muy diferente a otras porque...
 
+> ### Antecedentes Históricos
+> > La Industria del Software es bastante reciente históricamente y muy diferente a otras porque...
+
+
+
 > > **Osborne 1979 **
 > > Describió una “nueva revolución industrial”
 **Tofler 1980**
