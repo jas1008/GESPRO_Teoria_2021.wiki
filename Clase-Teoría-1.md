@@ -65,8 +65,13 @@ _Clase Teórica 1_
 
 > > > 
 > ### Creación del Concepto de Agilidad
-> > El desarrollo ágil es un marco conceptual que reconoce las distintas interacciones y cambios que ocurren en todo desarrollo de software. 
-> > Evolucionó a partir de varios métodos. El Término "Ágil" fue definido por el "Manifiesto Ágil" en 2001
+> > El desarrollo ágil es un marco conceptual que reconoce las distintas interacciones y cambios que ocurren en todo desarrollo de software. Este concepto viene de el movimiento Agile que surgió en el 2000 en la Reunión de Snowbird. En esa Reunión buscaron crear un método que construyera rápidamente un software de trabajo y ponerlo en manos de los usuarios finales.
+
+> > Este enfoque permitió a los usuarios obtener algunos beneficios empresariales mas rápido y al equipo de software obtener información rápida sobre el alcance y la dirección del producto a desarrollar.
+
+> > La retroalimentación rápida y la voluntad de cambio resultaron ser las características clave del movimiento ágil. Si el equipo de software no conoce lo que el cliente quiere exactamente se le realizaría una primera aproximación, luego con los comentarios se iría construyendo ese proyecto.
+
+> > Evolucionó a partir de varios métodos. El Término "Ágil" fue definido por el "Manifiesto Ágil" en 2001.
 
 > > La agilidad es la capacidad de diseñar los pasos a seguir en función del aprendizaje que surge de los resultados producidos por los pasos anteriores y de la habilidad de adaptarse a los cambios del contexto, con el fin de alcanzar los objetivos propuestos de manera efectiva
 
@@ -94,3 +99,17 @@ _Clase Teórica 1_
 
 > > Para un modelo que se basa en el trabajo con entornos con un alto valor de inestabilidad y propensión al cambio, tener una dependencia fuerte respecto de la planificación inicial no solo es muy probable que de lugar a un producto que no cumpla con las expectativas esperadas sino que además va en contra de la idea principal del modelo mismo.                                                                                                                         
     Por ello, más que un plan aprueba de bombas, pero con pies de barro, en este contexto resulta mucho más útil la anticipación mediante un seguimiento continuo del proyecto, y la adaptabilidad con carácter proactivo de los posibles planes establecidos.  
+
+> ### Los 12 principios del manifiesto ágil
+> > 1. La prioridad es satisfacer al cliente a través de una entrega temprana y continua de software de valor.
+> > 2. Los procesos ágiles se doblegan al cambio como ventaja competitiva para el cliente.
+> > 3. Entregar con frecuencia software que funcione, con preferencia en periodos breves.
+> > 4. Las personas del negocio y los desarrolladores deben trabajar juntos de forma cotidiana a través del proyecto.
+> > 5. Construcción de proyectos en torno a individuos motivados.
+> > 6. Desarrollo del equipo mediante la conversación cara a cara.
+> > 7. El software que funciona es la principal medida del progreso.
+> > 8. Los procesos ágiles promueven el desarrollo sostenido.
+> > 9. La atención continua a la excelencia técnica enaltece la agilidad.
+> > 10. La simplicidad como arte de maximizar la cantidad de trabajo que se hace, es esencial.
+> > 11. Las mejores arquitecturas, requisitos y diseños emergen de equipos que se autoorganizan.
+> > 12. El equipo reflexiona sobre la forma de ser más efectivo y ajusta su conducta en consecuencia.
