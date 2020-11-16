@@ -32,6 +32,8 @@ _Clase Teórica 1_
 > > * Definir los recursos disponibles.
 > > * Definir el presupuesto
 
+> > > ![Gestion predictiva](https://github.com/jas1008/GESPRO_Teoria_2021/blob/main/ClaseTeoria1/800px-Gestion_predictiva.png)
+
 > > **Estándares de producción y mantenimiento Software**
 
 > > Engloba los procesos más relacionados con la gestión y preparación, necesarios para el desarrollo del sistema software.
@@ -61,7 +63,7 @@ _Clase Teórica 1_
 > > **Aseguramiento de la calidad**
 > > Asegurará que los productos obtenidos y los procesos del ciclo de vida del proyecto cumplen con los requerimientos y los planes establecidos.
 
-
+> > > ![Procesos](https://github.com/jas1008/GESPRO_Teoria_2021/blob/main/ClaseTeoria1/procesos-generales-de-una-empresa-de-dise%C3%B1o-y-desarrollo-de-aplicaciones-inform%C3%A1ticas.jpg)
 
 > > > 
 > ### Creación del Concepto de Agilidad
@@ -77,6 +79,9 @@ _Clase Teórica 1_
 
 ## 2.2 El Manifiesto Ágil
 > ### Posee cuatro pilares fundamentales:
+
+> > ![Los 4 pilares del manifiesto ágil](https://github.com/jas1008/GESPRO_Teoria_2021/blob/main/ClaseTeoria1/Pilares.PNG)
+
 > > Personas ANTES que Procesos
 
 > > Los procesos son una parte muy importante de la gestión de Proyectos dado que estos son una guía de operación formada por una serie de herramientas que, si están implementadas correctamente mejoran la eficiencia y dan un gran apoyo.                                                                                      
@@ -84,10 +89,14 @@ _Clase Teórica 1_
     En realidad, y así lo demuestran los estudios más recientes en producción basada en procesos y reingeniería de procesos, los procesos deben ser una ayuda y soporte para guiar el trabajo; adaptándose estos a las organizaciones, equipos y personas que hacen uso de ellos y no al revés.                  
     El enfoque de que buenos procesos significa buenos resultados fue creado durante los 90, y a día de hoy, en proyectos siempre cambiantes donde se requiere adaptabilidad e innovación, no darse cuenta de este hecho es comprar un billete al fracaso.
 
+> > > ![Personas antes que procesos](https://github.com/jas1008/GESPRO_Teoria_2021/blob/main/ClaseTeoria1/Colaboracion.PNG)
+
 > > Funcionalidad del Producto ANTES que Documentación Extensiva
 
 > > Con este fundamento no se quiere decir que la Documentación sea innecesaria ni mucho menos, sino que, la información que se puede obtener en este tipo de proyectos, mediante la retroalimentación por el uso de software es mucho más valiosa y rica que aquella aportada por la documentación la cuál suele estar más orientada a cuestiones legales o normativas que no tienen tanta relevancia para el desarrollo del proyecto.                                
     Por ello, mientras se esté en la etapa de desarrollo se debe dejar al mínimo posible la generación de documentación que no aporta valor real pero si produce trabajo añadido.
+
+> > > ![Funcionalidad](https://github.com/jas1008/GESPRO_Teoria_2021/blob/main/ClaseTeoria1/Funcionalidad.PNG)
 
 > > Colaboración con el Cliente ANTES que Negociación Contractual
 
@@ -95,10 +104,15 @@ _Clase Teórica 1_
     Para el desarrollo ágil un resultado satisfactorio no es aquel que cumple una serie de requisitos puestos en un papel al principio del proyecto, sino darle al cliente el producto que busca.                                                                                                                   
     Por ello y por el carácter siempre cambiante de este ámbito el cliente debe ser un miembro más del equipo, participando y ofreciendo Feedback continuo sobre el resultado esperado.
 
+> > > ![Colaboracion](https://github.com/jas1008/GESPRO_Teoria_2021/blob/main/ClaseTeoria1/Colaboracion.PNG)
+
 > > Respuesta ante Cambio ANTES Que seguir el Plan
 
 > > Para un modelo que se basa en el trabajo con entornos con un alto valor de inestabilidad y propensión al cambio, tener una dependencia fuerte respecto de la planificación inicial no solo es muy probable que de lugar a un producto que no cumpla con las expectativas esperadas sino que además va en contra de la idea principal del modelo mismo.                                                                                                                         
     Por ello, más que un plan aprueba de bombas, pero con pies de barro, en este contexto resulta mucho más útil la anticipación mediante un seguimiento continuo del proyecto, y la adaptabilidad con carácter proactivo de los posibles planes establecidos.  
+
+> > > ![Respuesta](https://github.com/jas1008/GESPRO_Teoria_2021/blob/main/ClaseTeoria1/Respuesta.PNG)
+
 
 > ### Los 12 principios del manifiesto ágil
 > > 1. La prioridad es satisfacer al cliente a través de una entrega temprana y continua de software de valor.
