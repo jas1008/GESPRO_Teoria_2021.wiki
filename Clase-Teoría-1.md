@@ -45,20 +45,20 @@ _Clase Teórica 1_
 > > Procesos operativos
 > > Define los procesos a realizar desde el punto de vista de la construcción del sistema software.
 
-> > Análisis
+> > **Análisis**
 > > Comprende las actividades y tareas en la fase de análisis del sistema de información (ASI), y las definidas  en la fase de planificación de pruebas (PPB1), y parcialmente, en la fase de análisis y diseño de las pruebas (APB), indicando además las herramientas de uso en cada actividad y tarea.
 
-> > Diseño
+> > **Diseño**
 > > Comprende las actividades y tareas en la fase de diseño del sistema de información (DSI), y parcialmente, las definidas en la fase de análisis y diseño de las pruebas (APB)., indicando además las herramientas de uso en cada actividad y tarea.
 
-> > Implementación
+> > **Implementación**
 > > Comprende las actividades y tareas en la fase de construcción del sistema de información (CSI), y parcialmente,  en la fase de ejecución de pruebas (EPB), indicando además las herramientas de uso en cada actividad y tarea.
 > > Se indican también las mejores prácticas de aplicación en dicha fase, orientadas a mejorar tanto la ejecución del propio proceso, como a optimizar la tarea de entrega del sistema software.
 
-> > Implantación y aceptación del sistema
+> > **Implantación y aceptación del sistema**
 > > Comprende las actividades y tareas en la fase de implantación y aceptación del sistema (IAS), y parcialmente,  en la fase de ejecución de pruebas (EPB).
 
-> > Aseguramiento de la calidad
+> > **Aseguramiento de la calidad**
 > > Asegurará que los productos obtenidos y los procesos del ciclo de vida del proyecto cumplen con los requerimientos y los planes establecidos.
 
 
