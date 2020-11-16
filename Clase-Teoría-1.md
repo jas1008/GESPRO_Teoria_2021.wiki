@@ -14,7 +14,7 @@ _Clase Teórica 1_
 
 -----------------------------------
 
-> ### Definición y Creación de Estándares y Disciplinas
+> ### **Definición y Creación de Estándares y Disciplinas**
 
 > Surge la necesidad de definir unos estándares para la producción y mantenimiento de software
 
@@ -25,12 +25,12 @@ _Clase Teórica 1_
 > > **Gestión de Proyectos Predictiva**
 
 > > La gestión de proyectos predictiva es la disciplina que trata de la planificación, organización, seguimiento y control de los aspectos de un proyecto para alcanzar los objetivos del mismo de forma segura y satisfaciendo las especificaciones definidas de plazo y coste. Se basa en la planificación, el seguimiento y el control.
-> > * Especificar los objetivos del proyecto (definidos en el alcance)
-> > * Estructurarlo en actividades y tareas
-> > * Establecer la secuencia, prioridades y dependencia entre tareas.
-> > * Estimar la duración de las tareas.
-> > * Definir los recursos disponibles.
-> > * Definir el presupuesto
+1. > > * Especificar los objetivos del proyecto (definidos en el alcance)
+2. > > * Estructurarlo en actividades y tareas
+3. > > * Establecer la secuencia, prioridades y dependencia entre tareas.
+4. > > * Estimar la duración de las tareas.
+5. > > * Definir los recursos disponibles.
+6. > > * Definir el presupuesto
 
 > > > ![Gestion predictiva](https://github.com/jas1008/GESPRO_Teoria_2021/blob/main/ClaseTeoria1/800px-Gestion_predictiva.png)
 
@@ -38,35 +38,35 @@ _Clase Teórica 1_
 
 > > Engloba los procesos más relacionados con la gestión y preparación, necesarios para el desarrollo del sistema software.
 
-> > Preparación y provisión.
+1. > > Preparación y provisión.
 > > Definir el alcance del desarrollo a realizar, las infraestructuras técnicas necesarias para su ejecución y los acuerdos de gestión del proceso.
 
-> > Administración del proyecto.
+2. > > Administración del proyecto.
 > > Comprende las actividades y tareas necesarias para la correcta administración del proyecto.
 
-> > Procesos operativos
+3. > > Procesos operativos
 > > Define los procesos a realizar desde el punto de vista de la construcción del sistema software.
 
-> > **Análisis**
+4. > > Análisis
 > > Comprende las actividades y tareas en la fase de análisis del sistema de información (ASI), y las definidas  en la fase de planificación de pruebas (PPB1), y parcialmente, en la fase de análisis y diseño de las pruebas (APB), indicando además las herramientas de uso en cada actividad y tarea.
 
-> > **Diseño**
+5. > > Diseño
 > > Comprende las actividades y tareas en la fase de diseño del sistema de información (DSI), y parcialmente, las definidas en la fase de análisis y diseño de las pruebas (APB)., indicando además las herramientas de uso en cada actividad y tarea.
 
-> > **Implementación**
+6. > > Implementación
 > > Comprende las actividades y tareas en la fase de construcción del sistema de información (CSI), y parcialmente,  en la fase de ejecución de pruebas (EPB), indicando además las herramientas de uso en cada actividad y tarea.
 > > Se indican también las mejores prácticas de aplicación en dicha fase, orientadas a mejorar tanto la ejecución del propio proceso, como a optimizar la tarea de entrega del sistema software.
 
-> > **Implantación y aceptación del sistema**
+7. > > Implantación y aceptación del sistema
 > > Comprende las actividades y tareas en la fase de implantación y aceptación del sistema (IAS), y parcialmente,  en la fase de ejecución de pruebas (EPB).
 
-> > **Aseguramiento de la calidad**
+8. > > Aseguramiento de la calidad
 > > Asegurará que los productos obtenidos y los procesos del ciclo de vida del proyecto cumplen con los requerimientos y los planes establecidos.
 
 > > > ![Procesos](https://github.com/jas1008/GESPRO_Teoria_2021/blob/main/ClaseTeoria1/procesos-generales-de-una-empresa-de-dise%C3%B1o-y-desarrollo-de-aplicaciones-inform%C3%A1ticas.jpg)
 
 > > > 
-> ### Creación del Concepto de Agilidad
+> ### **Creación del Concepto de Agilidad**
 > > El desarrollo ágil es un marco conceptual que reconoce las distintas interacciones y cambios que ocurren en todo desarrollo de software. Este concepto viene de el movimiento Agile que surgió en el 2000 en la Reunión de Snowbird. En esa Reunión buscaron crear un método que construyera rápidamente un software de trabajo y ponerlo en manos de los usuarios finales.
 
 > > Este enfoque permitió a los usuarios obtener algunos beneficios empresariales mas rápido y al equipo de software obtener información rápida sobre el alcance y la dirección del producto a desarrollar.
@@ -77,12 +77,12 @@ _Clase Teórica 1_
 
 > > La agilidad es la capacidad de diseñar los pasos a seguir en función del aprendizaje que surge de los resultados producidos por los pasos anteriores y de la habilidad de adaptarse a los cambios del contexto, con el fin de alcanzar los objetivos propuestos de manera efectiva
 
-## 2.2 El Manifiesto Ágil
+## **2.2 El Manifiesto Ágil**
 > ### Posee cuatro pilares fundamentales:
 
 > > ![Los 4 pilares del manifiesto ágil](https://github.com/jas1008/GESPRO_Teoria_2021/blob/main/ClaseTeoria1/Pilares.PNG)
 
-> > Personas ANTES que Procesos
+1. > > Personas ANTES que Procesos
 
 > > Los procesos son una parte muy importante de la gestión de Proyectos dado que estos son una guía de operación formada por una serie de herramientas que, si están implementadas correctamente mejoran la eficiencia y dan un gran apoyo.                                                                                      
     Sin embargo, por muy novedosos o eficientes que sean estos, si no tienen tras ellos un equipo de personas con la formación y la actitud adeudadas, generarán pocos o ningún resultado.                                                                           
@@ -91,14 +91,14 @@ _Clase Teórica 1_
 
 > > > ![Personas antes que procesos](https://github.com/jas1008/GESPRO_Teoria_2021/blob/main/ClaseTeoria1/Colaboracion.PNG)
 
-> > Funcionalidad del Producto ANTES que Documentación Extensiva
+2. > > Funcionalidad del Producto ANTES que Documentación Extensiva
 
 > > Con este fundamento no se quiere decir que la Documentación sea innecesaria ni mucho menos, sino que, la información que se puede obtener en este tipo de proyectos, mediante la retroalimentación por el uso de software es mucho más valiosa y rica que aquella aportada por la documentación la cuál suele estar más orientada a cuestiones legales o normativas que no tienen tanta relevancia para el desarrollo del proyecto.                                
     Por ello, mientras se esté en la etapa de desarrollo se debe dejar al mínimo posible la generación de documentación que no aporta valor real pero si produce trabajo añadido.
 
 > > > ![Funcionalidad](https://github.com/jas1008/GESPRO_Teoria_2021/blob/main/ClaseTeoria1/Funcionalidad.PNG)
 
-> > Colaboración con el Cliente ANTES que Negociación Contractual
+3. > > Colaboración con el Cliente ANTES que Negociación Contractual
 
 > > Las prácticas ágiles son usadas con mayor frecuencia con productos cuya definición inicial es difusa en los detalles o en los que los requisitos pueden ir variando en función de factores ajenos al proyecto.                                                                                          
     Para el desarrollo ágil un resultado satisfactorio no es aquel que cumple una serie de requisitos puestos en un papel al principio del proyecto, sino darle al cliente el producto que busca.                                                                                                                   
@@ -106,7 +106,7 @@ _Clase Teórica 1_
 
 > > > ![Colaboracion](https://github.com/jas1008/GESPRO_Teoria_2021/blob/main/ClaseTeoria1/Colaboracion.PNG)
 
-> > Respuesta ante Cambio ANTES Que seguir el Plan
+4. > > Respuesta ante Cambio ANTES Que seguir el Plan
 
 > > Para un modelo que se basa en el trabajo con entornos con un alto valor de inestabilidad y propensión al cambio, tener una dependencia fuerte respecto de la planificación inicial no solo es muy probable que de lugar a un producto que no cumpla con las expectativas esperadas sino que además va en contra de la idea principal del modelo mismo.                                                                                                                         
     Por ello, más que un plan aprueba de bombas, pero con pies de barro, en este contexto resulta mucho más útil la anticipación mediante un seguimiento continuo del proyecto, y la adaptabilidad con carácter proactivo de los posibles planes establecidos.  
