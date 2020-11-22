@@ -18,16 +18,18 @@ van evolucionando los requisitos.
 producto robusto.
 
 Las preferencias de la gestión ágil las recoge el manifiesto:
-
+![Foto1](https://github.com/jas1008/GESPRO_Teoria_2021/blob/main/newfolder/T3D10Uno.png)
 Ciclo del desarrollo ágil:
 1. Concepto.
 2. Especulación
 3. Exploración
 4. Revisión
 5. Cierre
-![Foto](https://github.com/jas1008/GESPRO_Teoria_2021/blob/main/newfolder/T3D10Dos.png)
+![Foto2](https://github.com/jas1008/GESPRO_Teoria_2021/blob/main/newfolder/T3D10Dos.png)
 
 Principales modelos de gestión ágil:
 - Scrum.
+![Foto3](https://github.com/jas1008/GESPRO_Teoria_2021/blob/main/newfolder/T3D11.png)
 - XP (Extreme Programming).
 - TDD (Test-Driven Design).
+
