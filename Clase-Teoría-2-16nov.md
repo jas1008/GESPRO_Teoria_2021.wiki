@@ -21,7 +21,7 @@ producto robusto.
 
 ## Preferencias
 Las preferencias de la gestión ágil las recoge el manifiesto:
-![Foto1](https://github.com/jas1008/GESPRO_Teoria_2021/blob/main/newfolder/T3D10Uno.png)
+![Foto1](https://github.com/jas1008/GESPRO_Teoria_2021/blob/main/newfolder/T3D10Uno.pngraw=true)
 
 ## Ciclo del desarrollo ágil.
 1. Concepto.
