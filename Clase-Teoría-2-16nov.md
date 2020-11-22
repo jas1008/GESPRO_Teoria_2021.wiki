@@ -2,6 +2,21 @@
 
 # 2. Nuevo escenario
 
+## Gestión de proyectos en entornos rápidos e inestables
+En la gestión de proyectos que se llevan a cabo en un entorno rápido e inestable, ya se cuenta con que la calidad sea elevada, tenga unos costes reducidos y una gran diferenciación como en cualquier proyecto. Sin embargo, estando en entornos rápidos e inestables, entran en juego dos conceptos importantes: velocidad, que el proyecto se desarrolle lo más rápido posible siempre y cuando la velocidad no lo perjudique; y la flexibilidad, pues es importante saber cómo adaptarse a los cambios que puedan surgir durante el desarrollo del proyecto.
+
+Se pueden encontrar tres tipos de escenarios en la gestión de proyectos:
+-	Secuencial: tiene un marco más bien teórico. Las fases son independientes, cuando acaba una empieza la siguiente
+-	Secuencial con solapamiento: es similar a la anterior, pero con la diferencia de que las fases se solapan, es decir, antes de acabar la primera fase, la segunda ya está empezando. Este tipo de secuencialidad es típica en la gestión clásica de proyectos.
+-	Solapado: las fases se solapan unas con otras, empiezan prácticamente de seguido sin esperar a que acabe la anterior. Tiene mayor solapamiento que el anterior. Es un nuevo escenario, en el que el producto se desarrolla mediante una interacción constante de un equipo multidisciplinar que trabaja en conjunto desde el inicio del proyecto hasta su final. 
+
+
+
+Existen una serie de características del nuevo escenario, las cuales se pueden diferenciar en dos tipos: Las fundamentales y las menos fundamentales.
+Las primeras son, como su nombre indican, las primeras y fundamentales que tienen estos nuevos escenarios. Lanzar constantemente novedades es una característica fundamental, ya que en estos escenarios lo común es ver las novedades que se van introduciendo. Sin embargo, el entorno tecnológico es muy inestable, lo cual requiere que las novedades sean lanzadas y que por ellas mismas evolucionen dentro del mercado. La segunda característica fundamental es la reducción del tiempo de desarrollo, ya que ese es uno de los fines que tienen estos nuevos escenarios, tardar menos en desarrollar un proyecto.
+Las menos fundamentales son también importantes, pero no tanto como las anteriores. En este grupo también hay otras dos. La primera es ir cambiando e introduciendo mejoras rápidas para mejorar las características de estos nuevos escenarios. La segunda es innovar, pues todo con el paso del tiempo puede quedar obsoleto, por ello hay que tener nuevas ideas que innoven y que mejoren el escenario.
+Todo esto, exige que las empresas que adopten estos nuevos escenarios tener una capacidad de agilidad y cambio constante mientras se desarrolla el producto.
+
 ## Contrastes
 Diferencias entre el desarrollo tradicional y el desarrollo ágil:
 
