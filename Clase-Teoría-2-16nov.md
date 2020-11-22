@@ -4,7 +4,21 @@
 
 ## Contrastes
 Diferencias entre el desarrollo tradicional y el desarrollo ágil:
+
 ![Foto4](https://github.com/jas1008/GESPRO_Teoria_2021/blob/main/newfolder/T3D7.png)
+
+## Equipos agiles
+Los principios y valores en los que se basan las metodologías ágiles tienen como principal característica realizar entregas rápidas y continuas de software funcionando. Estos parten de una visión general sin conocer como será el final, generan un incremento de funcionalidad con regularidad. Emplean equipos multidisciplinares que trabajen juntos.
+
+Fuente: (https://www.bbva.com/es/metodologia-agile-la-revolucion-las-formas-trabajo/#:~:text='Agile'%20es%20mucho%20m%C3%A1s%20que,y%20entregarse%20en%20pocas%20semanas.)
+
+## Características
+Las características del campo scrum (Ágil):
+1. *Incertidumbre.* 
+2. *Auto-organizacion.*
+3. *Control sutil.*
+4. *Difusión y transferencia del conocimiento.*
+
 # 3. Gestión de proyectos ágil
 
 ## Descripción.
@@ -27,7 +41,7 @@ Las preferencias de la gestión ágil las recoge el manifiesto:
 ![Foto1](https://github.com/jas1008/GESPRO_Teoria_2021/blob/main/newfolder/T3D10Uno.png)
 
 ## Ciclo del desarrollo ágil.
-1. *Concepto.* Se crea la vision del producto o servicio que quiere obtener. Se decide y selecciona al equipo de personas que lo llevara a cabo. Partir sin una vision determinada produce esfuerzo baldio. Igual que para una empresa, la vision es un factor critico para el éxito del proyecto. Se necesita tener la vision de lo que se quiere, y conocer el alcance del proyecto. Esta información la deben compartir todos los integrantes del equipo.
+1. *Concepto.* Se crea la visión del producto o servicio que quiere obtener. Se decide y selecciona al equipo de personas que lo llevara a cabo. Partir sin una visión determinada produce esfuerzo baldío. Igual que para una empresa, la visión es un factor critico para el éxito del proyecto. Se necesita tener la visión de lo que se quiere, y conocer el alcance del proyecto. Esta información la deben compartir todos los integrantes del equipo.
 
 2. *Especulación.* Se determinan las limitaciones impuestas por el entorno de negocio (costes y agendas principalmente) y se determina la primera aproximación de lo que se puede producir.
 
