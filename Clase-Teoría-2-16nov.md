@@ -25,7 +25,7 @@ Ciclo del desarrollo ágil:
 3. Exploración
 4. Revisión
 5. Cierre
-https://github.com/jas1008/GESPRO_Teoria_2021/blob/main/newfolder/T3D10Dos.png
+(https://github.com/jas1008/GESPRO_Teoria_2021/blob/main/newfolder/T3D10Dos.png)
 
 Principales modelos de gestión ágil:
 - Scrum.
