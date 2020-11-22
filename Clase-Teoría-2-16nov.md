@@ -2,6 +2,9 @@
 
 # 2. Nuevo escenario
 
+## Contrastes
+Diferencias entre el desarrollo tradicional y el desarrollo ágil:
+![Foto4](https://github.com/jas1008/GESPRO_Teoria_2021/blob/main/newfolder/T3D7.png)
 # 3. Gestión de proyectos ágil
 
 ## Descripción.
