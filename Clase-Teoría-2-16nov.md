@@ -20,6 +20,7 @@ Se pueden encontrar tres tipos de escenarios en la gestión de proyectos:
 
 ![Foto6](https://github.com/jas1008/GESPRO_Teoria_2021/blob/main/newfolder/Captura1.png)
 
+## Características
 Existen una serie de características del nuevo escenario, las cuales se pueden diferenciar en dos tipos: Las fundamentales y las menos fundamentales.
 Las primeras son, como su nombre indican, las primeras y fundamentales que tienen estos nuevos escenarios. Lanzar constantemente novedades es una característica fundamental, ya que en estos escenarios lo común es ver las novedades que se van introduciendo. Sin embargo, el entorno tecnológico es muy inestable, lo cual requiere que las novedades sean lanzadas y que por ellas mismas evolucionen dentro del mercado. La segunda característica fundamental es la reducción del tiempo de desarrollo, ya que ese es uno de los fines que tienen estos nuevos escenarios, tardar menos en desarrollar un proyecto.
 Las menos fundamentales son también importantes, pero no tanto como las anteriores. En este grupo también hay otras dos. La primera es ir cambiando e introduciendo mejoras rápidas para mejorar las características de estos nuevos escenarios. La segunda es innovar, pues todo con el paso del tiempo puede quedar obsoleto, por ello hay que tener nuevas ideas que innoven y que mejoren el escenario.
