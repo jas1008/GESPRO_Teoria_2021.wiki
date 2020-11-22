@@ -14,11 +14,12 @@ Fuente: (https://www.bbva.com/es/metodologia-agile-la-revolucion-las-formas-trab
 
 ## Características
 Las características del campo scrum (Ágil):
-1. *Incertidumbre.* 
-2. *Auto-organizacion.*
-3. *Control sutil.*
-4. *Difusión y transferencia del conocimiento.*
+1. *Incertidumbre.* Se trabaja en un entorno de incertidumbre consustancial. La dirección apunta cual es la meta  basándose en términos genéricos. No se proporciona un plan detallado del producto final, y al mismo tiempo se da al equipo un margen amplio de libertad. 
+2. *Auto-organizacion.* Son equipos sin roles de gestión ni pautas de asignación de tareas. No es lo mismo auto organizado que autodirigido, es decir, estos tienen una dirección la cual marca el final, pero ellos deben ser los que deben lograr llegar hasta ahí. Deben empezar por crear su propia organización y buscar el conocimiento necesario. Las tres características fundamentales que debe cumplir estos equipos son: Autonomía, Autosuperación y Auto enriquecimiento.
+3. *Control sutil.* La gestión establece puntos de control suficientes para evitar que el escenario de ambigüedad, inestabilidad y tensión del “campo de Scrum” evolucione hacia el descontrol. Pero debe gestionarse sin un control rígido que impediría la creatividad y la espontaneidad.
+4. *Difusión y transferencia del conocimiento.* Todos los miembros aportan y aprenden del resto del equipo, de las investigaciones para mejorar el valor y el componente innovador que espera el cliente y de la experiencia del desarrollador.
 
+Fuente: (https://www.scrummanager.net/bok/index.php/Campo_de_Scrum)
 # 3. Gestión de proyectos ágil
 
 ## Descripción.
