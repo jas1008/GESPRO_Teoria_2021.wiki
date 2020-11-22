@@ -3,3 +3,5 @@ Este va a ser el home en el que tendremos que crear enlaces para cada una de las
 
 
 [Clase Teoría 1](https://github.com/jas1008/GESPRO_Teoria_2021/wiki/Clase-Teor%C3%ADa-1).
+
+[Clase Teoría 2](https://github.com/jas1008/GESPRO_Teoria_2021/wiki/Clase-Teor%C3%ADa-1).
