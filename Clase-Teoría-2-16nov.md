@@ -24,11 +24,17 @@ Las preferencias de la gestión ágil las recoge el manifiesto:
 ![Foto1](https://github.com/jas1008/GESPRO_Teoria_2021/blob/main/newfolder/T3D10Uno.png)
 
 ## Ciclo del desarrollo ágil.
-1. Concepto.
-2. Especulación
-3. Exploración
-4. Revisión
-5. Cierre
+1. *Concepto.* Se crea la vision del producto o servicio que quiere obtener. Se decide y selecciona al equipo de personas que lo llevara a cabo. Partir sin una vision determinada produce esfuerzo baldio. Igual que para una empresa, la vision es un factor critico para el éxito del proyecto. Se necesita tener la vision de lo que se quiere, y conocer el alcance del proyecto. Esta información la deben compartir todos los integrantes del equipo.
+
+2. *Especulación.* Se determinan las limitaciones impuestas por el entorno de negocio (costes y agendas principalmente) y se determina la primera aproximación de lo que se puede producir.
+
+3. *Exploración.* Desarrollo de las funcionalidades que para generar el siguiente incremento de producto, ha determinado el equipo en la etapa anterior.
+
+4. *Revisión.* El equipo y los usuarios revisan las funcionalidades construidas hasta ese momento. Trabajan y operan con el producto real para determinar su alineación y dirección con el objetivo.
+
+5. *Cierre.* Al llegar a la fecha de entrega de una versión de producto (fijada en la fase de concepto y revisada en las diferentes fases de especulación), se obtiene el producto esperado. Posiblemente éste seguirá en el mercado, y si se emplea gestión ágil es presumible que se trate de un producto que necesita versiones y mejoras frecuentes para no quedar obsoleto.
+
+Fuente: (http://arbo.com.ve/estructura-agil-de-scrum/)
 ![Foto2](https://github.com/jas1008/GESPRO_Teoria_2021/blob/main/newfolder/T3D10Dos.png)
 
 ## Principales modelos de gestión ágil:
