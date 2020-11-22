@@ -1,7 +1,7 @@
 # 1. Concepto clásico de gestión de proyectos
-##Definición de proyecto
+## Definición de proyecto
 Es una construcción de un resultado único, en una fechas previstas y con unos recursos previstos de antemano.
-##Principales características
+## Principales características
 * Basada en la aplicación sistemática de procesos repetibles y escalables.
 * Criterios de éxito: calidad, costes y fechas.
 * Carácter predictivo: ejecución según el plan inicial previsto
