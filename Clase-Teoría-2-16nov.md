@@ -12,6 +12,8 @@ Es una construcción de un resultado único, en una fechas previstas y con unos 
 ![Esq1](https://github.com/jas1008/GESPRO_Teoria_2021/blob/main/newfolder/Esquema3.T3.D4.png)
 ## Esquema de secuencia de Fase.
 ![Esq2](https://github.com/jas1008/GESPRO_Teoria_2021/blob/main/newfolder/CapturaEsquema1.T3.D5.PNG)
+## Esquema de como hacer gestión de proyectos.
+![Esq3](https://github.com/jas1008/GESPRO_Teoria_2021/blob/main/newfolder/CapturaEsquema2.T3.D4.PNG)
 # 2. Nuevo escenario
 
 ## Gestión de proyectos en entornos rápidos e inestables
