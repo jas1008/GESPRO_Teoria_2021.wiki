@@ -8,6 +8,10 @@ Es una construcción de un resultado único, en una fechas previstas y con unos 
 * Entorno estable
 * El objetivo de la propia gestión es: desarrollar un plan, mantener el cronograma y mantener los recursos que estimamos en la planificación.
 * Ciclo de vida formado por una secuencia de fases.
+## Esquema de producción basada en procesos.
+![Esq1](https://github.com/jas1008/GESPRO_Teoria_2021/blob/main/newfolder/Esquema3.T3.D4.png)
+## Esquema de secuencia de Fase.
+![Esq2](https://github.com/jas1008/GESPRO_Teoria_2021/blob/main/newfolder/CapturaEsquema1.T3.D5.PNG)
 # 2. Nuevo escenario
 
 ## Gestión de proyectos en entornos rápidos e inestables
