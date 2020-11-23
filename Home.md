@@ -4,7 +4,8 @@ Este va a ser el home en el que tendremos que crear enlaces para cada una de las
 
 [Clase Teoría 1(Manifiesto Ágil)](https://github.com/jas1008/GESPRO_Teoria_2021/wiki/Clase-Teor%C3%ADa-1).
 
-[Clase Teoría 2](https://github.com/jas1008/GESPRO_Teoria_2021/wiki/Clase-Teor%C3%ADa-2-16nov).
+[Clase Teoría 2 (Nuevo escenario)](https://github.com/jas1008/GESPRO_Teoria_2021/wiki/Clase-Teor%C3%ADa-2-16nov).
 
 [Clase Teoría 3 (Trello)](https://github.com/jas1008/GESPRO_Teoria_2021/wiki/Clase-Teor%C3%ADa-2-16nov)
-[Clase Teoría 4](https://github.com/jas1008/GESPRO_Teoria_2021/wiki/Clase-Teor%C3%ADa-4)
+
+[Clase Teoría 4 (Introducción a SCRUM)](https://github.com/jas1008/GESPRO_Teoria_2021/wiki/Clase-Teor%C3%ADa-4)
