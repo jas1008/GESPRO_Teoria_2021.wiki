@@ -1,16 +1,19 @@
 # 1. Introducción al modelo
 # 2. Las reglas de SCRUM
 ![Foto2](https://github.com/jas1008/GESPRO_Teoria_2021/blob/main/ClaseTeoria4/Captura2.PNG)
-Los elementos (o artefactos):
-• Pila del producto (product backlog):
-o Lista de requisitos del usuario en orden de prioridad
-o Crecerá y evolucionará durante el desarrollo
-• Pila del sprint (sprint backlog):
-o Lista de trabajos a los que el equipo se compromete
-hacer durante el sprint
-• Incremento:
-o Resultado del sprint
-o Debe añadir valor
+### Los elementos (o artefactos):
+
+a) Pila del producto (product backlog):
+   - Lista de requisitos del usuario en orden de prioridad
+   - Crecerá y evolucionará durante el desarrollo
+
+b) Pila del sprint (sprint backlog):
+   - Lista de trabajos a los que el equipo se compromete hacer durante el sprint
+
+c) Incremento:
+   - Resultado del sprint
+   - Debe añadir valor
+
 # 3. Control de la evolución del proyecto
 Las tácticas en SCRUM para controlar la evolución son la siguientes:
 ### Revisión tras cada sprint.
