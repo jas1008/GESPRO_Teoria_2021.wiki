@@ -1,0 +1,14 @@
+# 1. Introducción al modelo
+# 2. Las reglas de SCRUM
+# 3. Control de la evolución del proyecto
+Prácticas o tácticas en SCRUM para controlar la evolución:
+### Revisión tras cada sprint.
+Lo más que se tarda en identificar errores, problemas, etc., es la duración de un sprint.
+### Desarrollo incremental.
+No se trabaja con diseños o abstracciones, sino que al final de cada sprint se tiene un parte del producto operativa.
+### Desarrollo evolutivo (solapamiento de fases).
+Se acepta de inicio la inestabilidad, adoptando técnicas de trabajo que permitan la evolución sin degradar la calidad.
+### Auto-organización.
+Equipos con margen de decisión suficiente, sin dependencia total en un gestor de proyectos.
+### Colaboración.
+Ayuda dentro del equipo de desarrollo en función de las capacidades, no de un rol o un puesto.
