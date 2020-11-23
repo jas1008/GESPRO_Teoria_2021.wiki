@@ -1,6 +1,6 @@
 # 1. Introducción al modelo
 # 2. Las reglas de SCRUM
-![Foto2](https://github.com/jas1008/GESPRO_Teoria_2021/blob/main/ClaseTeoria4/Captura2.jpg)
+![Foto2](https://github.com/jas1008/GESPRO_Teoria_2021/blob/main/ClaseTeoria4/Captura2.PNG)
 Los elementos (o artefactos):
 • Pila del producto (product backlog):
 o Lista de requisitos del usuario en orden de prioridad
