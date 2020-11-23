@@ -1,7 +1,7 @@
 # 1. Introducción al modelo
 # 2. Las reglas de SCRUM
 # 3. Control de la evolución del proyecto
-Prácticas o tácticas en SCRUM para controlar la evolución:
+Las tácticas en SCRUM para controlar la evolución son la siguientes:
 ### Revisión tras cada sprint.
 Lo más que se tarda en identificar errores, problemas, etc., es la duración de un sprint.
 ### Desarrollo incremental.
