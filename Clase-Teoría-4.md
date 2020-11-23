@@ -6,6 +6,7 @@ Las tácticas en SCRUM para controlar la evolución son la siguientes:
 Lo más que se tarda en identificar errores, problemas, etc., es la duración de un sprint.
 ### Desarrollo incremental.
 No se trabaja con diseños o abstracciones, sino que al final de cada sprint se tiene un parte del producto operativa.
+![Foto1] (https://github.com/jas1008/GESPRO_Teoria_2021/blob/main/ClaseTeoria4/T5D8.jpg)
 ### Desarrollo evolutivo (solapamiento de fases).
 Se acepta de inicio la inestabilidad, adoptando técnicas de trabajo que permitan la evolución sin degradar la calidad.
 ### Auto-organización.
