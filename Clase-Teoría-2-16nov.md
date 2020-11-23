@@ -37,7 +37,7 @@ Todo esto, exige que las empresas que adopten estos nuevos escenarios tener una 
 ## Contrastes
 Diferencias entre el desarrollo tradicional y el desarrollo ágil:
 
-![Foto4](https://github.com/jas1008/GESPRO_Teoria_2021/blob/main/newfolder/T3D7.png)
+![Foto4] (https://github.com/jas1008/GESPRO_Teoria_2021/blob/main/newfolder/T3D7.png)
 
 ## Equipos agiles
 Los principios y valores en los que se basan las metodologías ágiles tienen como principal característica realizar entregas rápidas y continuas de software funcionando. Estos parten de una visión general sin conocer como será el final, generan un incremento de funcionalidad con regularidad. Emplean equipos multidisciplinares que trabajen juntos.
