@@ -1,4 +1,14 @@
 # 1. Introducción al modelo
+* Metodología simple que requiere una adaptación continua a las
+circunstancias y evolución del proyecto.
+* Tiene principios estructurales iguales a los del desarrollo ágil,por ejemplo:
+  * Parte de un concepto o visión
+  * Construcción incremental del producto.
+  * Cierre del producto.
+* Como método ágil: es un modo de desarrollo adaptable, orientado a las
+personas, y que emplea el modelo de construcción basado en
+iteraciones y revisiones.
+![Esq1T5](https://github.com/jas1008/GESPRO_Teoria_2021/blob/main/ClaseTeoria4/CapturaViñ1-T5.PNG)
 # 2. Las reglas de SCRUM
 ![Foto2](https://github.com/jas1008/GESPRO_Teoria_2021/blob/main/ClaseTeoria4/Captura2.PNG)
 ### Los elementos (o artefactos):
