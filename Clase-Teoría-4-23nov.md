@@ -30,7 +30,9 @@ Propietario del producto (product owner): responsable de logar el valor mayor de
 Equipo de desarrollo: grupo/s de trabajo encargados de desarrollar el producto
 ### Implicados.
 Dirección general, comercial, marketing, usuarios, etc.
+
 ![Foto3](https://github.com/jas1008/GESPRO_Teoria_2021/blob/main/ClaseTeoria4/T5D6.png)
+## Las reuniones:
 
 # 3. Control de la evolución del proyecto
 Las tácticas en SCRUM para controlar la evolución son la siguientes:
