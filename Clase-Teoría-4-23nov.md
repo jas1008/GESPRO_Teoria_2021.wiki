@@ -23,7 +23,7 @@ b) Pila del sprint (sprint backlog):
 c) Incremento:
    - Resultado del sprint
    - Debe añadir valor
-## Los roles:
+### Los roles:
 Personas que intervienen o tienen de alguna manera (directa o indirecta) una relación con el proyecto. Tipos de roles:
 ### Comprometidos.
 Propietario del producto (product owner): responsable de logar el valor mayor del producto para los clientes, usuarios y restos de implicados
@@ -32,8 +32,17 @@ Equipo de desarrollo: grupo/s de trabajo encargados de desarrollar el producto
 Dirección general, comercial, marketing, usuarios, etc.
 
 ![Foto3](https://github.com/jas1008/GESPRO_Teoria_2021/blob/main/ClaseTeoria4/T5D6.png)
-## Las reuniones:
+### Las reuniones:
+### Planificación del sprint.
+Un día (máximo) de trabajo al inicio de cada sprint.
+Planificación del trabajo y objetivos a lograr en el sprint.
+### Seguimiento del sprint.
+Breve revisión diría.
+Cada miembro deberá describir sobre las tareas de ayer, las de hoy y sus posibles obstáculos o dificultades para dichas tareas.
+### Revisión del sprint.
+Análisis y revisión del incremento generado
 
+![Foto4](https://github.com/jas1008/GESPRO_Teoria_2021/blob/main/ClaseTeoria4/T5D7.png)
 # 3. Control de la evolución del proyecto
 Las tácticas en SCRUM para controlar la evolución son la siguientes:
 ### Revisión tras cada sprint.
