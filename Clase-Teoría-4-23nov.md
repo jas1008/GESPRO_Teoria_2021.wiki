@@ -23,6 +23,10 @@ b) Pila del sprint (sprint backlog):
 c) Incremento:
    - Resultado del sprint
    - Debe añadir valor
+## Los roles:
+   Personas que intervienen o tienen de alguna manera (directa o indirecta) una relación con el proyecto. Tipos de roles:
+  
+
 
 # 3. Control de la evolución del proyecto
 Las tácticas en SCRUM para controlar la evolución son la siguientes:
