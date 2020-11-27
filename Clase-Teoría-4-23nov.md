@@ -24,11 +24,11 @@ c) Incremento:
    - Resultado del sprint
    - Debe añadir valor
 ## Los roles:
-   Personas que intervienen o tienen de alguna manera (directa o indirecta) una relación con el proyecto. Tipos de roles:
-   Comprometidos:
+Personas que intervienen o tienen de alguna manera (directa o indirecta) una relación con el proyecto. Tipos de roles:
+a)Comprometidos:
       Propietario del producto (product owner): responsable de logar el valor mayor del producto para los clientes, usuarios y restos de implicados
       Equipo de desarrollo: grupo/s de trabajo encargados de desarrollar el producto
-   Implicados:
+b)Implicados:
       Dirección general, comercial, marketing, usuarios, etc.
 ![Foto3](https://github.com/jas1008/GESPRO_Teoria_2021/blob/main/ClaseTeoria4/T5D6.png)
 
