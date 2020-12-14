@@ -19,5 +19,5 @@ gestión de la empresa:
 * 9. Práctica y tecnologías ágiles
 
 De las anteriores se puede diferenciar entre:
-Responsabilidades de la organización (1. a 5.)
-Responsabilidades del proyecto (6. a 9.)
+Responsabilidades de la organización (i. a v.)
+Responsabilidades del proyecto (vi. a ix.)
