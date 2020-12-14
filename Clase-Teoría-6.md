@@ -54,6 +54,11 @@ Este equipo se encarga de los siguientes aspectos:
 - Todos comparten el mismo objetivo: conseguir el mayor valor posible para la visión del cliente
 - En el equipo:
   - Todos conocen y comprenden la visión del product owner
+  - Colaboran con él en el desarrollo de la pila del producto
+  - Comparten el objetivo de cada sprint y la responsabilidad de alcanzarlo
+  - Todos participan en las decisiones
+  - Se respeta las opiniones y aportaciones de todos
+  - Todos conocen el modelo de trabajo con SCRUM
 ### Scrum Master
 Responsable del funcionamiento del modelo SCRUM en el proyecto:
 * >  Asesoría y formación del product owner.
