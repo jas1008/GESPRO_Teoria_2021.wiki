@@ -24,31 +24,23 @@ Responsabilidades del proyecto (vi. a ix.)
 
 En SCRUM, las responsabilidades del proyecto están repartidas entre:
 
-- Responsable del funcionamiento de SCRUM:
-  - Scrum Master
-  - Suele ser una persona experta en SCRUM dentro de la organización
-  - Encargada de garantizas la ejecución y correcto funcionamiento de las
-    prácticas SCRUM en cada proyecto
+- El responsable del funcionamiento de SCRUM es el Scrum Master. Suele ser una persona experta en SCRUM dentro de la organización y se encarga de garantizar la ejecución y correcto funcionamiento de las prácticas SCRUM en cada proyecto.
 
-- Responsable de la gestión del producto:
-  - Propietario del producto (product owner)
-  - Encargado de definir la visión del producto, priorizar el trabajo y de la
-    financiación del proyecto
+- El responsable de la gestión del producto es el propietario del producto o product owner. Su función es definir la visión del producto, priorizar el trabajo y de la financiación del proyecto.
 
-- Responsable de la auto-organización y uso de prácticas y tecnologías ágiles:
-  - El equipo de desarrollo
+- El responsable de la auto-organización y uso de prácticas y tecnologías ágiles es el equipo de desarrollo.
 
 # 2. Roles.
 El propietario del producto o product owner puede hacer los siguientes puntos:
 
-- Una única persona para simplificar y facilitar la toma de decisiones con el cliente
+- Es la única persona para simplificar y facilitar la toma de decisiones con el cliente.
 - Desde el punto de vista del equipo de desarrollo, es la interfaz de comunicación
-  con el cliente
-- Requisito que debe cumplir quien ejerce este rol:
-  - Alto conocimiento del entorno de negocio del cliente, necesidades y
-    objetivos a cumplir con el desarrollo del sistema
-  - Tener atribuciones suficientes para la toma de decisiones necesarias
+  con el cliente.
+- Los requisitos que debe cumplir el propietario del producto:
+  - Tener un alto conocimiento del entorno de negocio del cliente, de las necesidades y
+    los objetivos que hay que cumplir con el desarrollo del sistema.
+  - Tener atribuciones suficientes para tomar decisiones necesarias.
   - Conocer SCRUM: desarrollo y administración de la pila del producto, y
-    participación en las reuniones de planificación de cada sprint
-  - Análisis continuo del negocio y del proyecto
-  - Si es posible, conocer y haber trabajado antes con el equipo de desarrollo
+    participación en las reuniones de planificación de cada sprint.
+  - Llevar un análisis continuo del negocio y del proyecto.
+  - Si es posible, conocer y haber trabajado antes con el equipo de desarrollo.
