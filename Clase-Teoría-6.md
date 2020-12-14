@@ -31,7 +31,8 @@ En SCRUM, las responsabilidades del proyecto están repartidas entre:
 - El responsable de la auto-organización y uso de prácticas y tecnologías ágiles que es el equipo de desarrollo.
 
 # 2. Roles.
-El propietario del producto o product owner puede hacer los siguientes puntos:
+### Product Owner
+El propietario del producto puede hacer los siguientes puntos:
 
 - Es la única persona para simplificar y facilitar la toma de decisiones con el cliente.
 - Desde el punto de vista del equipo de desarrollo, es la interfaz de comunicación
