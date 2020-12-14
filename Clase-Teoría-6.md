@@ -45,7 +45,15 @@ El propietario del producto puede hacer los siguientes puntos:
     participación en las reuniones de planificación de cada sprint.
   - Llevar un análisis continuo del negocio y del proyecto.
   - Si es posible, conocer y haber trabajado antes con el equipo de desarrollo.
+### Equipo de desarrollo
+Este equipo se encarga de los siguientes aspectos:
 
+- Recomendable que esté formado por 4-8 personas para facilitar y mantener la agilidad
+- Debe ser multidisciplinar, en el que todos trabajan conjuntamente para realizar cada sprint
+- Grupos de trabajo vs. Equipo
+- Todos comparten el mismo objetivo: conseguir el mayor valor posible para la visión del cliente
+- En el equipo:
+  - Todos conocen y comprenden la visión del product owner
 ### Scrum Master
 Responsable del funcionamiento del modelo SCRUM en el proyecto:
 * >  Asesoría y formación del product owner.
