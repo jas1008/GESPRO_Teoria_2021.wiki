@@ -24,26 +24,26 @@ Responsabilidades del proyecto (vi. a ix.)
 
 En SCRUM, las responsabilidades del proyecto están repartidas entre:
 
-• Responsable del funcionamiento de SCRUM:
+- Responsable del funcionamiento de SCRUM:
   - Scrum Master
   - Suele ser una persona experta en SCRUM dentro de la organización
   - Encargada de garantizas la ejecución y correcto funcionamiento de las
     prácticas SCRUM en cada proyecto
 
-• Responsable de la gestión del producto:
+- Responsable de la gestión del producto:
   - Propietario del producto (product owner)
   - Encargado de definir la visión del producto, priorizar el trabajo y de la
     financiación del proyecto
 
-• Responsable de la auto-organización y uso de prácticas y tecnologías ágiles:
+- Responsable de la auto-organización y uso de prácticas y tecnologías ágiles:
   - El equipo de desarrollo
 
 # 2. Roles.
 Propietario del producto (product owner)
-• Una única persona para simplificar y facilitar la toma de decisiones con el cliente
-• Desde el punto de vista del equipo de desarrollo, es la interfaz de comunicación
-con el cliente
-• Requisito que debe cumplir quien ejerce este rol:
+- Una única persona para simplificar y facilitar la toma de decisiones con el cliente
+- Desde el punto de vista del equipo de desarrollo, es la interfaz de comunicación
+  con el cliente
+- Requisito que debe cumplir quien ejerce este rol:
   - Alto conocimiento del entorno de negocio del cliente, necesidades y
     objetivos a cumplir con el desarrollo del sistema
   - Tener atribuciones suficientes para la toma de decisiones necesarias
