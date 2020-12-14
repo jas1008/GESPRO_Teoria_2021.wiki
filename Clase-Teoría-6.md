@@ -44,3 +44,17 @@ El propietario del producto o product owner puede hacer los siguientes puntos:
     participación en las reuniones de planificación de cada sprint.
   - Llevar un análisis continuo del negocio y del proyecto.
   - Si es posible, conocer y haber trabajado antes con el equipo de desarrollo.
+
+### Scrum Master
+Responsable del funcionamiento del modelo SCRUM en el proyecto:
+* >  Asesoría y formación del product owner.
+* >  Asesoría y formación del equipo.
+* >  Revisión y validación de la pila del producto.
+* >  Moderación de la reuniones.
+* >  Resolución de impedimentos que entorpezcan la ejecución de tareas.
+* >  Gestión de la dinámica de grupo y resolución de conflictos.
+* >  Diseño y mejora continua de las prácticas SCRUM en la organización.
+
+Es habitual que este rol:
+* > Se asigne a un líder del equipo en aquellas organizaciones con experiencia en agilidad.
+* > Lo asuma un puesto específico dentro de la organización.
